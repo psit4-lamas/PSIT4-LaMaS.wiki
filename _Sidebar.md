@@ -1,4 +1,4 @@
 - [Software Guidebook](Software-Guidebook)
     - [Idea](Idea)
     - [Architecture](Architecture)
-    - [Decision log](decision log)
+    - [Decision log](Decision-Log)
