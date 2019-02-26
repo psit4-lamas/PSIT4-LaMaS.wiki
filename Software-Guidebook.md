@@ -1,13 +1,3 @@
-# Context
-Here some text ...
-# Objectives and functional overview
-Somtext aswell
+Our software guidebook contains diffrent parts.
 
-# Quality Attributes / non-functional requirements
-...
-
-# Constraints
-...
-
-# Principles
-...
+On the context page we take a look on the idea and the main funtions of LaMaS:
