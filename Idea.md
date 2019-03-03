@@ -28,7 +28,7 @@ The web application needs an easy-to-use user interface. It must be self-explana
 
 ### Browser compatibility
 The web application must work correctly in the following browsers:
-- ![Firefox Logo](https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Firefox_Logo%2C_2017.svg/1024px-Firefox_Logo%2C_2017.svg.png)Firefox, Version 64+
+- Firefox, Version 64+
 - Chrome, Version 72+ (main release branch)
 
 Other browsers may also render the pages correctly, but are not officially supported.
