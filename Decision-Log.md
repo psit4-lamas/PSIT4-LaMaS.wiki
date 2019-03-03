@@ -2,7 +2,7 @@
 ...
 
 
-## TrevisCI
+## Travis CI
 ...
 
 
