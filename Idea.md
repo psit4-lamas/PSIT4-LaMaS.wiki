@@ -1,5 +1,5 @@
 # Context
-Every student might have encountered the situation where he/she misses a lecture and afterwards has to ask other students for their notes. Bad enough, the student also misses all conversation and discussions during the lecture. They are gone. Forever. But we can do better!
+Every student might have encountered the situation where he/she misses a lecture and afterwards has to ask other students for their notes. Bad enough, the student also misses all conversation and discussions during the lecture. They are gone. Forever. But we can do better! 💡
 
 With our product, we want to enable tutors to save recorded lectures to our platform called LaMaS, **L**e**a**rning **Ma**nagement **S**ystem. On this platform, each student can straightforwardly watch the recordings, discuss topics, ask questions and rate the lecture. In order to make the experience even better, LaMaS will provide access to the uploaded materials. No hassle anymore, just use LaMaS.
 
@@ -33,14 +33,14 @@ The web application must work correctly in the following browsers:
 
 Other browsers may also render the pages correctly, but are not officially supported.
 
-### Security
+### Security 👮
 The course materials can only be accessed after the user logs in. The web application needs to be secure, so that no content can be accessed without authentication. 
 
 ### Scalability
 The backend application needs to be scalable, so that it can handle more users and more videos without an extension of the software.
 At the beginning, It must be able to handle 50 users simultaneously.
 
-### Performance
+### Performance ⌛️
 Every link that is clicked needs to be loaded within 3 seconds. The videos must be shown without to stop because of latency on the server.  
 
 ### Internationalisation
@@ -53,7 +53,7 @@ This section provides information about constraints imposed on the development o
 ### Time
 As the platform needs to be in a viable state (i.e. working core functionality) at the end of May 2019, and each team member can invest a limited time to implement the project, the resulting application will only provide some main features, rather than the full set of features that is intended to be integrated into LaMaS. 
 
-### Budget and resources
+### Budget and resources 💷
 The team consists of six members, each of which has about 120h of work provided to the project. As an educational project, it is decided to use open source and free frameworks and platforms. The application will be delivered with limited resources. The free Firebase Spark Plan is limited to 1GB of stored data and 10GB of transfer per month (as of March 2019).
 
 ### Target Platform
