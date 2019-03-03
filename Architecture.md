@@ -1,4 +1,3 @@
-# Architecture
 ### Level 1: System Context diagram
 The System Context diagram shows the people who use it, and the other software systems that LaMaS System has a relationship with. Tutors use the LaMaS System to upload their lecture materials, while students view information about these lectures, and post comments or questions. The LaMaS System itself uses the existing Firebase platform System to do this, which uses the Firebase Authentication System to authenticate LaMaS users.
 
