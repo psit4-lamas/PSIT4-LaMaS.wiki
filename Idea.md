@@ -28,8 +28,8 @@ The web application needs an easy-to-use user interface. It must be self-explana
 
 ### Browser compatibility
 The web application must work correctly in the following browsers:
-- Firefox, Version 64+
-- Chrome, Version 72+ (main release branch)
+- ![](https://drive.google.com/uc?export=view&id=1nwbrJkb366D-RZ2vD6dMYe1GbbqY8ywr) Firefox, Version 64+
+- ![](https://drive.google.com/uc?export=view&id=1u7wVkM1ZG6Yfl3alID5yOj9HNe3t_NIx) Chrome, Version 72+ (main release branch)
 
 Other browsers may also render the pages correctly, but are not officially supported.
 
