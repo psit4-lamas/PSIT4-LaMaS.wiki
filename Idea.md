@@ -50,7 +50,7 @@ The web interface will be completely in English. As all students are able to und
 # Constraints
 This section provides information about constraints imposed on the development of our project.
 
-### Time
+### Time ⏰
 As the platform needs to be in a viable state (i.e. working core functionality) at the end of May 2019, and each team member can invest a limited time to implement the project, the resulting application will only provide some main features, rather than the full set of features that is intended to be integrated into LaMaS. 
 
 ### Budget and resources 💷
