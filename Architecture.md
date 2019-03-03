@@ -12,6 +12,4 @@ The Firebase System gets data (such as user information, comments, ratings, …)
 
 ![](https://doc-04-5k-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/t3i8mi61taektau8quc13s84r54qtuis/1551643200000/05610362579746586322/*/14dVAHOu2aTpJas-sLTfdAzl0iKExBneF?e=view)
 
-### Level 3: Component diagram
-The Component diagram shows some (rather than all) of the components within the Firebase Functions Container. Here, there are three Spring MVC Rest Controllers providing access points for the JSON/HTTPS API, with each controller subsequently using other components to access data from the Firebase Storage, Firebase Database, and Firebase Software System.
 
