@@ -10,6 +10,6 @@ The Single-Page Application consumes a JSON/HTTPS API, which is provided by Fire
 In LaMaS System, Storage, Database, and Functions logics are developed and maintained within LaMaS Software System, while the infrastructure is provided and maintained by Firebase (Google) itself.
 The Firebase System gets data (such as user information, comments, ratings, …) from the Firebase Database (NoSQL document-oriented database). From Firebase Storage (Google Cloud Storage bucket) it gets user-generated content (such as files and videos). The Firebase Functions container provides customised APIs to listen to events and where additional features can be defined.
 
-![](https://doc-04-5k-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/t3i8mi61taektau8quc13s84r54qtuis/1551643200000/05610362579746586322/*/14dVAHOu2aTpJas-sLTfdAzl0iKExBneF?e=view)
+![](https://drive.google.com/uc?export=view&id=14dVAHOu2aTpJas-sLTfdAzl0iKExBneF)
 
 
