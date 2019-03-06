@@ -15,18 +15,32 @@
 ## Considered Options
 
 * Tomcat (incl. JSP)
-* Java Spring Framework
+* Java Spring Framework & Spring Boot
 * Google's Firebase Framework
 
 ## Decision Outcome
 
-Chosen option: "[option 1]", because [justification. e.g., only option, which meets k.o. criterion decision driver | which resolves force force | … | comes out best (see below)].
+Chosen option: "Google's Firebase Framework", because it will help us to focus on our main features without the need to worry about scalability, configurations or security on the server side.
 
+## Pros and Cons of the Options <!-- optional -->
 
-# Technology on backend 
+### Tomcat (incl. JSP)
 
-We didn’t get happy with the idea of a Tomcat Server that serves Java Server Pages, as this technology is no more a state-of-the-art and we could get into trouble with scalability of the server. At the end, we would need a lot time for the configuration of Tomcat and would always risk not to get what we need.
+* Bad, because no more state-of-the-art.
+* Bad, because we could get in trouble with scalability of the server.
+* Bad, because it takes a long time to configure it correctly.
+* Bad, because we would risk not getting what we want.
 
-Spring Framework and Spring Boot was also in consideration. It has the advantage of being a Java Framework and all team members have previous knowledge in Java programming. However, a lot of effort to integrate authentication and handle video streaming features would be necessary to make the application work reliably. Therefore this option was deemed unsatisfying.
+### Java Spring Framework & Spring Boot
 
-In conclusion, we decided to use Google’s Firebase framework. This framework has many advantages. Firstly, it’s easy to integrate with our frontend library, React. Additionally it has a lot of nice out-of-the-box features, for example the authentication system that we can use. It’s better to use an established system for authentication rather than trying to build one on our own (which would finally be in fact insecure). This will help us to focus on our main features without the need to worry about scalability, configurations or security on the server side.
+* Good, because it has the advantage of being a Java Framework.
+* Good, because all team members have previous knowledge in Java programming.
+* Bad, because it takes a lot of effort to integrate authentication.
+* Bad, because video streaming features would be necessary to make the application work reliably.
+
+### Google's Firebase Framework
+
+* Good, because it's easy to integrate with our frontend library, React.
+* Good, because it has a lot of nice out-of-the-box features, for example the authentication system that we can use.
+* Good, because it’s better to use an established system for authentication rather than trying to build one on our own.
+* … <!-- numbers of pros and cons can vary -->
