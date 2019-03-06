@@ -1,6 +1,6 @@
-* Status: [accepted] <!-- optional -->
-* Deciders: [Tram Anh Duong, Vanessa Haas, Markus Wüest, Martin Wädensweiler, Aleksandar Spasojevic, David Kern] <!-- optional -->
-* Date: [2019-03-06] <!-- optional -->
+* Status: accepted <!-- optional -->
+* Deciders: Tram Anh Duong, Vanessa Haas, Markus Wüest, Martin Wädensweiler, Aleksandar Spasojevic, David Kern <!-- optional -->
+* Date: 2019-03-06 <!-- optional -->
 
 ## Context and Problem Statement
 
@@ -14,10 +14,9 @@
 
 ## Considered Options
 
-* [option 1]
-* [option 2]
-* [option 3]
-* … <!-- numbers of options can vary -->
+* Tomcat (incl. JSP)
+* Java Spring Framework
+* Google's Firebase Framework
 
 ## Decision Outcome
 
@@ -25,7 +24,6 @@ Chosen option: "[option 1]", because [justification. e.g., only option, which me
 
 
 # Technology on backend 
-About the backend application, we discussed many opportunities. One was, to use a Tomcat Server with Java Server Pages, another was to use the Java Spring Framework, and finally Google’s Firebase framework.
 
 We didn’t get happy with the idea of a Tomcat Server that serves Java Server Pages, as this technology is no more a state-of-the-art and we could get into trouble with scalability of the server. At the end, we would need a lot time for the configuration of Tomcat and would always risk not to get what we need.
 
