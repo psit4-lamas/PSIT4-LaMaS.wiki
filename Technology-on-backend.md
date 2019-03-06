@@ -9,7 +9,7 @@
 ## Decision Drivers <!-- optional -->
 
 * use state-of-the-art technology
-* don't program everything yourself, rather use features from frameworks
+* don't program everything yourself, rather use features from the framework
 * use something which is easily configured
 
 ## Considered Options
