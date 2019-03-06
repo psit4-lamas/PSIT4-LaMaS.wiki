@@ -4,7 +4,7 @@
 
 ## Context and Problem Statement
 
-For our product LaMaS we need a frontend application and need to decided which technology we should use.
+For our product LaMaS we needed a frontend application and had to decide which technology we should use.
 
 ## Considered Options
 
