@@ -4,7 +4,7 @@
 
 ## Context and Problem Statement
 
-[Describe the context and problem statement, e.g., in free form using two to three sentences. You may want to articulate the problem in form of a question.]
+For our product LaMaS we needed a backend framework and had to decide which one we should use.
 
 ## Decision Drivers <!-- optional -->
 
