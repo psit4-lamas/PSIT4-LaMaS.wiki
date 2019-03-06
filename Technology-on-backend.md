@@ -43,4 +43,3 @@ Chosen option: "Google's Firebase Framework", because it will help us to focus o
 * Good, because it's easy to integrate with our frontend library, React.
 * Good, because it has a lot of nice out-of-the-box features, for example the authentication system that we can use.
 * Good, because it’s better to use an established system for authentication rather than trying to build one on our own.
-* … <!-- numbers of pros and cons can vary -->
