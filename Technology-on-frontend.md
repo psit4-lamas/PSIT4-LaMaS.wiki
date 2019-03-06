@@ -1,5 +1,3 @@
-# Technology on frontend
-
 * Status: [ accepted ] <!-- optional -->
 * Deciders: [ Tram Anh Duong, Vanessa Haas, Markus Wüest, Martin Wädensweiler, Aleskandar Spasojevic, David Kern ] <!-- optional -->
 * Date: [ 2019-03-06 ] <!-- optional -->
