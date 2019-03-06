@@ -8,9 +8,9 @@
 
 ## Decision Drivers <!-- optional -->
 
-* [driver 1, e.g., a force, facing concern, …]
-* [driver 2, e.g., a force, facing concern, …]
-* … <!-- numbers of drivers can vary -->
+* use state-of-the-art technology
+* don't program everything yourself, rather use features from frameworks
+* use something which is easily configured
 
 ## Considered Options
 
