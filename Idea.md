@@ -103,3 +103,25 @@ CI/CD are used to discover and address issues during the development process fro
 
 ### Git workflow
 The Git-Flow model will be used as defined by Vincent Driessen.
+
+## Definition of Ready for User Stories
+We consider the "INVEST criteria", which provides us with useful Definition of Ready requirements which can be applied to Product Backlog Items (PBI, User Stories).
+
+- I (*Independent*). The PBI should be self-contained and it should be possible to bring it into progress without a dependency upon another PBI or an external resource.
+- N (*Negotiable*). A good PBI should leave room for discussion regarding its optimal implementation.
+- V (*Valuable*). The value a PBI delivers to stakeholders should be clear.
+- E (*Estimable*). A PBI must have a size relative to other PBIs.
+- S (*Small*). PBIs should be small enough to estimate with reasonable accuracy and to plan into a time-box such as a Sprint.
+- T (*Testable*). Each PBI should have clear acceptance criteria which allow its satisfaction to be tested.
+
+Given this list, a User Story to be considered "Ready" needs to fulfil
+- [ ] User Story in the format of "As a _user role_, I want _action_ so that _goal/benefit_"
+- [ ] User Story has a 2 – 4 word short summary
+- [ ] User Story is small enough to fit in one sprint
+- [ ] User Story is understood by all sprint participants
+- [ ] User Story is estimated
+- [ ] User Story has clear and concise acceptance criteria which describe all of the features of the story
+- [ ] User Story needs to be testable
+- [ ] User Story has no external dependencies that could block the progress of the user story  
+- [ ] User Story identifies external expertise and provides contact details
+
