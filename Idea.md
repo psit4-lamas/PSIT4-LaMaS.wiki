@@ -104,7 +104,7 @@ CI/CD are used to discover and address issues during the development process fro
 ### Git workflow
 The Git-Flow model will be used as defined by Vincent Driessen.
 
-## Definition of Ready for User Stories
+# Definition of Done and Ready
 We consider the "INVEST criteria", which provides us with useful Definition of Ready requirements which can be applied to Product Backlog Items (PBI, User Stories).
 
 - I (*Independent*). The PBI should be self-contained and it should be possible to bring it into progress without a dependency upon another PBI or an external resource.
@@ -114,6 +114,7 @@ We consider the "INVEST criteria", which provides us with useful Definition of R
 - S (*Small*). PBIs should be small enough to estimate with reasonable accuracy and to plan into a time-box such as a Sprint.
 - T (*Testable*). Each PBI should have clear acceptance criteria which allow its satisfaction to be tested.
 
+## Definition of Ready for User Stories
 Given this list, a User Story to be considered "Ready" needs to fulfil
 - [ ] User Story in the format of "As a _user role_, I want _action_ so that _goal/benefit_"
 - [ ] User Story has a 2 – 4 word short summary
@@ -125,3 +126,20 @@ Given this list, a User Story to be considered "Ready" needs to fulfil
 - [ ] User Story has no external dependencies that could block the progress of the user story  
 - [ ] User Story identifies external expertise and provides contact details
 
+## Definition of Done for User Stories
+The very same principles e.g INVEST apply here as well.
+
+A User Story to be considered "Done" needs to fulfil
+
+- [ ] User Story is implemented
+- [ ] Project builds without errors
+- [ ] Project deployed on the test environment identical to production platform
+- [ ] Automated functional, non-functional, system and system integration tests passed
+- [ ] Tests on devices/browsers listed in the project assumptions passed
+- [ ] Acceptance tests passing
+- [ ] Pull Request to `develop` branch created
+- [ ] Code Review session performed (Quality Assurance, Coding Guidelines and Standards, follow this: https://gist.github.com/cazala/3f6cc82f6b5aa42e210090f7a11f8cb7)
+- [ ] Issues from Code Review session resolved
+- [ ] Refactoring completed (Architecture, SonarQube)
+- [ ] Any configuration or build changes documented
+- [ ] Documentation updated (if exists)
