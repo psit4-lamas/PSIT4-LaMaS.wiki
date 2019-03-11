@@ -143,3 +143,8 @@ A User Story to be considered "Done" needs to fulfil
 - [ ] Refactoring completed (Architecture, SonarQube)
 - [ ] Any configuration or build changes documented
 - [ ] Documentation updated (if exists)
+
+## Definition of Ready for Sprint
+- [ ] All User Stories of the following Sprint have status "Ready"
+- [ ] Sprint Backlog prioritized
+- [ ] Whole team has its capacity evaluated
