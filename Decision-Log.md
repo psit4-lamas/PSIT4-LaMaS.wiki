@@ -6,6 +6,7 @@ All decisions are listed here:
 
 * [Coding environment](Coding-environment)
 * [Technology on frontend](Technology-on-frontend)
+* [Framework for frontend](Framework-for-frontend)
 * [Technology on backend](Technology-on-backend)
 * [Technology for testing pipeline](Technology-for-testing-pipeline)
 * [Process of deployment](Process-of-deployment)
