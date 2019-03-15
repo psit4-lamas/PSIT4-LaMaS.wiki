@@ -1,5 +1,3 @@
-# [short title of solved problem and solution]
-
 * **Status:** [proposed | rejected | accepted | deprecated | … | superseded by [ADR-0005](0005-example.md)] <!-- optional -->
 * **Deciders:** Tram Anh Duong, Vanessa Haas, Markus Wüest, Martin Wädensweiler, Aleksandar Spasoale, David Kern <!-- optional -->
 * **Date:** [YYYY-MM-DD when the decision was last updated] <!-- optional -->
