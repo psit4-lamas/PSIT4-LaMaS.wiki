@@ -29,7 +29,5 @@ https://ant.design
 
 https://semantic-ui.com
 
-* Good, because [argument a]
-* Good, because [argument b]
-* Bad, because [argument c]
-* … <!-- numbers of pros and cons can vary -->
+* Good, because the design looks modern and nice.
+* Good, because it has a lot of helpful online pages in English.
