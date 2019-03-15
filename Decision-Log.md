@@ -1,6 +1,6 @@
 During the development of our project we had to make different decisions.
 
-And example for an ADR template can be found on [here](Decision-Log-Example).
+And example for our ADR template can be found [here](Decision-Log-Example). Open the page, open Edit-Mode and copy the whole structure.
 
 All decisions are listed here:
 
