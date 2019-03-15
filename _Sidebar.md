@@ -4,7 +4,7 @@
     - [Architecture](Architecture)
     - [Decision log](Decision-Log)
         - [Decision Log Example](Decision-Log-Example)
+        - [Coding environment](Coding-environment)
         - [Technology on frontend](Technology-on-frontend)
         - [Technology on backend](Technology-on-backend)
         - [Technology for testing pipeline](Technology-for-testing-pipeline)
-        - [Coding environment](Coding-environment)
