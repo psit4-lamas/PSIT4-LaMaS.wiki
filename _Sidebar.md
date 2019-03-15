@@ -7,4 +7,4 @@
         - [Technology on frontend](Technology-on-frontend)
         - [Technology on backend](Technology-on-backend)
         - [Technology for testing pipeline](Technology-for-testing-pipeline)
-        - [Technology for coding environment](Technology-for-coding-environment)
+        - [Coding environment](Coding-environment)
