@@ -4,7 +4,7 @@ And example for our ADR template can be found [here](Decision-Log-Example). Open
 
 All decisions are listed here:
 
+* [Coding environment](Coding-environment)
 * [Technology on frontend](Technology-on-frontend)
 * [Technology on backend](Technology-on-backend)
 * [Technology for testing pipeline](Technology-for-testing-pipeline)
-* [Technology for coding environment](Technology-for-coding-environment)
