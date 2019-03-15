@@ -5,8 +5,8 @@
 ## Context and Problem Statement
 
 The team asked themself two questions?
-_How can we automate our deployment process?_
-_What form of automatic deployment process do we use?_
+* _How can we automate our deployment process?_
+* _What form of automatic deployment process do we use?_
 
 ## Considered Options
 
