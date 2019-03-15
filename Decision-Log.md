@@ -8,3 +8,4 @@ All decisions are listed here:
 * [Technology on frontend](Technology-on-frontend)
 * [Technology on backend](Technology-on-backend)
 * [Technology for testing pipeline](Technology-for-testing-pipeline)
+* [Process of deployment](Process-of-deployment)
