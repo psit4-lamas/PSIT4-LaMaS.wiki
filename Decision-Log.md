@@ -1,5 +1,7 @@
 During the development of our project we had to make different decisions.
 
+And example for an ADR template can be found on [here](Decision-Log-Example).
+
 All decisions are listed here:
 
 * [Technology on frontend](Technology-on-frontend)
