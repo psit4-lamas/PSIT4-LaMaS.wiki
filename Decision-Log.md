@@ -8,5 +8,6 @@ All decisions are listed here:
 * [Technology on frontend](Technology-on-frontend)
 * [Framework for frontend](Framework-for-frontend)
 * [Technology on backend](Technology-on-backend)
+* [Framework for testing](Framework-for-testing)
 * [Technology for testing pipeline](Technology-for-testing-pipeline)
 * [Process of deployment](Process-of-deployment)
