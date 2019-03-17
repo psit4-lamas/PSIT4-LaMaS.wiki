@@ -4,7 +4,6 @@
 
 ## Context and Problem Statement
 
-[Describe the context and problem statement, e.g., in free form using two to three sentences. You may want to articulate the problem in form of a question.]
 _How can be automate our testing?_
 
 ## Decision Drivers <!-- optional -->
