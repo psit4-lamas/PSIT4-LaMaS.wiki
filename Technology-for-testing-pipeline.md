@@ -4,7 +4,7 @@
 
 ## Context and Problem Statement
 
-_How can be automate our testing?_
+_How can we automate our testing?_
 
 ## Decision Drivers <!-- optional -->
 
