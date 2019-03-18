@@ -7,13 +7,13 @@ If you want to contribute improving our LaMaS application, please apply the foll
 ...
 
 ### Create a pull request (PR)
-**/!\** When creating a PR for your feature branch, please make sure the your branch will be merged into **_develop_** instead of _master_ branch!
+**/!\\** When creating a PR for your feature branch, please make sure the your branch will be merged into **_develop_** instead of _master_ branch!
 - Write a short description of the features your PR will include, which you want to be merged into develop
 - Create the PR for the User Story (US) you want to implement as soon as the new Sprint starts
 -  
 
 ## Code Style Guideline
-**/!\** when using automated prettifier, please ensure to trigger the following order:
+**/!\\** when using automated prettifier, please ensure to trigger the following order:
 **1)** prettier prettifier
 **2)** intelliJ prettifier
 
