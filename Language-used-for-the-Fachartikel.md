@@ -1,6 +1,6 @@
-* **Status:** [proposed | rejected | accepted | deprecated | … | superseded by [ADR-0005](0005-example.md)] <!-- optional -->
+* **Status:** accepted <!-- optional -->
 * **Deciders:** Tram Anh Duong, Vanessa Haas, Markus Wüest, Martin Wädensweiler, Aleksandar Spasoale, David Kern <!-- optional -->
-* **Date:** [YYYY-MM-DD when the decision was last updated] <!-- optional -->
+* **Date:** 2019-03-25 <!-- optional -->
 
 Technical Story: [description | ticket/issue URL] <!-- optional -->
 
