@@ -1,10 +1,14 @@
 During the development of our project we had to make different decisions.
 
-And example for our ADR template can be found [here](Decision-Log-Example). Open the page, open Edit-Mode and copy the whole structure.
+An example for our ADR template can be found [here](Decision-Log-Example). Open the page, open Edit-Mode and copy the whole structure.
 
 All decisions are listed here:
 
+* [Language used for the Fachartikel](Language-used-for-the-Fachartikel)
+
+* [Filehosting-Platform for documents](Filehosting-Platform-for-documents)
 * [Coding environment](Coding-environment)
+
 * [Technology on frontend](Technology-on-frontend)
 * [Framework for frontend](Framework-for-frontend)
 * [Technology on backend](Technology-on-backend)
