@@ -4,7 +4,7 @@ An example for our ADR template can be found [here](Decision-Log-Example). Open 
 
 All decisions are listed here:
 
-* [Language used for the Fachartikel](Language-used-for-the-Fachartikel)
+* [Language used for the professional article](Language-used-for-the-professional-article)
 * [Filehosting-Platform for documents](Filehosting-Platform-for-documents)
 * [Coding environment](Coding-environment)
 * [Technology on frontend](Technology-on-frontend)
