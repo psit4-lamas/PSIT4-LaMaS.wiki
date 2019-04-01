@@ -4,7 +4,7 @@
 
 ## Context and Problem Statement
 
-Due to the fact that we right our professional article in English, we had to decide if we will use British or American English. In the end the article should be uniform.
+Due to the fact that we wright our professional article in English, we had to decide if we will use British or American English. In the end the article should be uniform.
 
 ## Considered Options
 
@@ -13,4 +13,4 @@ Due to the fact that we right our professional article in English, we had to dec
 
 ## Decision Outcome
 
-Chosen option: "British English", because the team decided to do so.
+Chosen option: "British English", because the team decided to use it.
