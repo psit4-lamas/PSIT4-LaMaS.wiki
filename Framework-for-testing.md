@@ -13,7 +13,7 @@
 
 ## Considered Options
 
-* JEST
+* JEST/Enzyme
 * Jasmine
 * Nightwash JS
 * Selenium
@@ -21,11 +21,11 @@
 
 ## Decision Outcome
 
-Chosen option: "JEST", because comes out best (see below).
+Chosen option: "JEST/Enzyme" and "Nightwash", because they come out best (see below).
 
 ## Pros and Cons of the Options <!-- optional -->
 
-### JEST
+### JEST/Enzyme
 
 https://jestjs.io
 
