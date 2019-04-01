@@ -17,7 +17,6 @@
 * Jasmine
 * Nightwash JS
 * Selenium
-* … <!-- numbers of options can vary -->
 
 ## Decision Outcome
 
