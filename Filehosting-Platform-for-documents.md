@@ -17,14 +17,14 @@ Chosen option: "Google Drive", because comes out best (see below).
 
 ### Google Drive
 
-[example | description | pointer to more information | …] <!-- optional -->
+https://drive.google.com/
 
 * Good, because it offers the possibility to share documents with team members.
 * Good, because documents can be edited by many team members simultaneously.
 
 ### Dropbox
 
-[example | description | pointer to more information | …] <!-- optional -->
+https://www.dropbox.com
 
 * Good, because it offers the possibility to share documents with team members.
 * Bad, because the documents can't be edited by multiple users simultaneously.
