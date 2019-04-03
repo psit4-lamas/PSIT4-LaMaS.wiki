@@ -2,5 +2,5 @@
 - [Software Guidebook](Software-Guidebook)
     - [Idea](Idea)
     - [Architecture](Architecture)
-        - [authorization conditions](authorization conditions)
+        - [Authorization Conditions](Authorization-Conditions)
     - [Decision log](Decision-Log)
