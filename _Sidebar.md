@@ -8,7 +8,6 @@
     - [Architecture](Architecture)
     - [External Interfaces (Eventuell)](External-Interfaces)
     - [Code](Code)
-        - [Authorization Conditions](Authorization-Conditions)
     - [Data (Eventuell)](Data)
     - [Infrastructure Architecture (Eventuell)](Infrastructure-Architecture)
     - [Deployment](Deployment)
