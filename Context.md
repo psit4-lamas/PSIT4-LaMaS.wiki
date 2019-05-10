@@ -1,0 +1,4 @@
+# Context
+Every student might have encountered the situation where he/she misses a lecture and afterwards has to ask other students for their notes. Bad enough, the student also misses all conversation and discussions during the lecture. They are gone. Forever. But we can do better! 💡
+
+With our product, we want to enable tutors to save recorded lectures to our platform called LaMaS, **L**e**a**rning **Ma**nagement **S**ystem. On this platform, each student can straightforwardly watch the recordings, discuss topics, ask questions and rate the lecture. In order to make the experience even better, LaMaS will provide access to the uploaded materials. No hassle anymore, just use LaMaS.
