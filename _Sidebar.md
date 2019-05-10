@@ -1,6 +1,7 @@
 - [Home](Home)
 - [Software Guidebook](Software-Guidebook)
     - [Idea](Idea)
+        - [Context](Idea#context)
     - [Architecture](Architecture)
         - [Authorization Conditions](Authorization-Conditions)
     - [Decision log](Decision-Log)
