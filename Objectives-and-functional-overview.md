@@ -1,4 +1,3 @@
-# Objectives and functional overview
 The main idea of our project is to offer tutors the possibility to upload video recordings or other materials of their lectures to a ZHAW internal website and allow their students the chance to easily rewatch single lessons.
  
 During the meetings with our Product Owner we also came up with the following features:
