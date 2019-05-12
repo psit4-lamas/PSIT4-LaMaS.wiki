@@ -1,5 +1,5 @@
 # Console
-When it comes to operating LaMaS, we make use of the Console that Google Firebase provides us with. Various aspects, from
+When it comes to operating LaMaS, we make use of the Console that Google Firebase provides us. Various aspects, from
 * Develop
 * Quality
 * Analytics
