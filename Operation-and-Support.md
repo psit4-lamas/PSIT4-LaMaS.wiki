@@ -12,5 +12,5 @@ up to Hosting, everything is in there. In order to open the console, visit https
 All services by Google Firebase report their current (working) status on https://status.firebase.google.com/.
 
 # Support
-If Support is required, go to https://firebase.google.com/support and pick your category for a request.
+If Support is needed, go to https://firebase.google.com/support and pick your category for a request.
 
