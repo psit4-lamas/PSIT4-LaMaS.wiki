@@ -11,6 +11,7 @@ The product will be developed using Firebase and afterwards deployed on the Goog
 
 ### Legal constraint
 The applications needs to provide a facility to ensure compliance with the Digital Millennium Copyright Act (DMCA). The intention of the DMCA is to prosecute copyright infringement on the internet.
+LaMas needs to comply with General Data Protection Regulation (GDPR).
 
 ### Skillset of the Development team
 Our team members have following skills:
