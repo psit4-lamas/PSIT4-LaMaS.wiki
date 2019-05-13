@@ -6,7 +6,7 @@
     - [Constraints](Constraints)
     - [Principles](Principles)
     - [Architecture](Architecture)
-    - [External Interfaces (Eventuell)](External-Interfaces)
+    - [External Interfaces](External-Interfaces)
     - [Code](Code)
     - [Data (Eventuell)](Data)
     - [Infrastructure Architecture (Eventuell)](Infrastructure-Architecture)
