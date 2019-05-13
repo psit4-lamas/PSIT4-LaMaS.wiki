@@ -1,0 +1,2 @@
+All our data is also stored on Google's Firebase infrastructure.
+Data is saved in Cloud Firestore, videos and other uploaded files are stored on Cloud Storage and our web application is hosted on Cloud Hosting.
