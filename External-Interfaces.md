@@ -14,3 +14,6 @@ Cloud Functions provides backend functions which are consumed from the frontend 
 
 ### Firebase Hosting
 Firebase Hosting is used to host our web application.
+
+### More information needed?
+Please refer to [Firebase Documentation](https://firebase.google.com/docs)
