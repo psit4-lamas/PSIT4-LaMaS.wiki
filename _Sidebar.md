@@ -9,7 +9,6 @@
     - [External Interfaces](External-Interfaces)
     - [Code](Code)
     - [Data (Eventuell)](Data)
-    - [Infrastructure Architecture (Eventuell)](Infrastructure-Architecture)
     - [Deployment](Deployment)
     - [Operation and Support](Operation-and-Support)
     - [Decision log](Decision-Log)
