@@ -1,6 +1,5 @@
 We make extensive use of Google's Firebase
 
-
 ### Firebase Auth
 Firebase Auth provides a secure solution for handling authentication.
 
