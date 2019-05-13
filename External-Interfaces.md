@@ -1,10 +1,10 @@
 # Firebase
 We make extensive use of Google's Firebase
 
-## Firebase Auth
+### Firebase Auth
 Firebase Auth provides a secure solution for handling authentication.
 
-## Cloud Firestore
+### Cloud Firestore
 Cloud Firestore is a NoSQL document database
 
 ## Cloud Storage
