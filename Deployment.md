@@ -1,3 +1,1 @@
-Instructions to deploy the LaMaS Application on your own Firebase Instance can be reviewed here:
-
-https://github.com/psit4-lamas/PSIT4-LaMaS/releases/download/v0.5/LaMaS.Deployment.Manual.pdf
+Instructions to deploy the [LaMaS application](https://github.com/psit4-lamas/PSIT4-LaMaS/releases/download/v0.5/lamas-release_13-05-2019.zip) on your own Firebase instance can be reviewed in the [LaMaS Deployment Manual](https://github.com/psit4-lamas/PSIT4-LaMaS/releases/download/v0.5/LaMaS.Deployment.Manual.pdf).
