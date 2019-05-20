@@ -1,7 +1,7 @@
 # Retrospective
 
 ## Set the Stage: Emoticon Project Gauge
-Let each team member choose how they feel right now about the project. You can choose more than one option
+Let each team member choose how they feel right now about the project. You can choose more than one option:
 ![EmoticonTable](https://i.imgur.com/l92mQrM.png)
 
 ## Gather Data: Repeat & Avoid
