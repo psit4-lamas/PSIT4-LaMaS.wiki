@@ -2,9 +2,9 @@
 
 ## Stop doing
 * Meetings are too long: 
-   * not clear:
-*** what is expected in the meeting?
-*** what quality is expected? (finished version?)
+ * not clear:
+    * what is expected in the meeting?
+* what quality is expected? (finished version?)
 * discussion were too long:
 * have of the document was not ready to be reviewed and needed to be rewritten during the meeting
 * we often wander from the subject
