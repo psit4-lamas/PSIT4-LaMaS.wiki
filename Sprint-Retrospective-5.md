@@ -28,12 +28,12 @@ Everyone rates the last iteration on a scale from 1 to 10. Then they have to sug
 
 | Rating | Action |
 |--------|--------|
-| 1      | bla    |
-|        |        |
-|        |        |
-|        |        |
-|        |        |
-|        |        |
+| 8      | bla    |
+|  7      |        |
+|   6     |        |
+|    9    |        |
+|     5   |        |
+|      6  |        |
 
 ## Decide What To Do: Have beer 🍻
 We decided that we need to have a beer together. That was how we closed the retrospective :D
