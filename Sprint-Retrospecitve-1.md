@@ -7,7 +7,7 @@ stop not asking questions / stop trying too long by oneself → deliver more oft
 Team, you are great! :D
 
 ## Start doing
--
+...
 
 ## Action points
 @everyone: push code on the PR, add a comment describing the encountered problem and address it to someone for review/support
