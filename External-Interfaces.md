@@ -1,24 +1,15 @@
-We make extensive use of Google's Firebase
+We make extensive use of Google's Firebase.
+Firebase Auth for authentication, Firestore as the NoSQL database, Cloud Storage to store videos and documents, Cloud Functions for backend functionality and Hosting to host the web application.
 
-### Firebase Auth
-Firebase Auth provides a secure solution for handling authentication.
+To check if a user is logged in we use 
+`
+firebase.auth().onAuthStateChanged((user) => {
+if (user) {
+      ...
+} else {
+    ...
+}
+});
+`
 
-
-### Cloud Firestore
-Cloud Firestore is a NoSQL document database
-
-
-### Cloud Storage
-Cloud Storage is where Firebase stores videos and documents that are uploaded by LaMaS’ users.
-
-
-### Cloud Functions
-Cloud Functions provides backend functions which are consumed from the frontend application to handle user uploads and to process data before saving it to the database.
-
-
-### Firebase Hosting
-Firebase Hosting is used to host our web application.
-
-
-### More information needed?
-Please refer to [Firebase Documentation](https://firebase.google.com/docs)
+`firebase.auth().signInWithEmailAndPassword(email, password);`
