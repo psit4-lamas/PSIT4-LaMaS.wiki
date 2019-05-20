@@ -3,7 +3,6 @@ Firebase Auth for authentication, Firestore as the NoSQL database, Cloud Storage
 
 To check if a user is logged in we use:
 
-
 `
 firebase.auth().onAuthStateChanged((user) => {
     if (user) {...} else {...}
@@ -11,7 +10,6 @@ firebase.auth().onAuthStateChanged((user) => {
 `
 
 To log a user in we use this function:
-
 
 `firebase.auth().signInWithEmailAndPassword(email, password);`
 
