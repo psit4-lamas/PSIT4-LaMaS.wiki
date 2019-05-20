@@ -1,4 +1,6 @@
 # Sprint Retrospective
+
+## Setup the Stage
 ![https://retromat.org/en/?id=82](https://i.imgur.com/nPtsPeN.png)
 * Aleks:        sick, nothing, wedding
 * David:        failed, sick, delay
@@ -7,6 +9,7 @@
 * Tramy:     management, upset, grateful
 * Vanessa:    frustrated, annoyed, tired
 
+## Generate Insights
 ![https://retromat.org/en/?id=8](https://i.imgur.com/YsjzLxA.png)
 Problems:
 * a lot of points/tasks still open in the sprint
