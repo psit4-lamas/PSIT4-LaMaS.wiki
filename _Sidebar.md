@@ -14,7 +14,7 @@
     - [Decision log](Decision-Log)
 - [Definition of Done and Ready](Definition-of-Done-and-Ready)
 - [Sprint Retrospectives](Sprint-Retrospectives)
-    - [Sprint Retrospective 0](Sprint-Retrospecitve-0)
+    - [Sprint Retrospective 0](Sprint-Retrospective-0)
     - [Sprint Retrospective 1](Sprint-Retrospecitve-1)
     - [Sprint Retrospective 2](Sprint-Retrospecitve-2)
     - [Sprint Retrospective 3](Sprint-Retrospecitve-3)
