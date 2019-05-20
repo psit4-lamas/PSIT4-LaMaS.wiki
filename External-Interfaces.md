@@ -8,7 +8,8 @@ firebase.auth().onAuthStateChanged((user) => {
     if (user) {...} else {...}
 });
 `
-
+  
+  
 To log a user in we use this function:
 
 `firebase.auth().signInWithEmailAndPassword(email, password);`
