@@ -19,6 +19,5 @@
     - [Sprint Retrospective 2](Sprint-Retrospecitve-2)
     - [Sprint Retrospective 3](Sprint-Retrospecitve-3)
     - [Sprint Retrospective 4](Sprint-Retrospecitve-4)
-    - [Sprint Retrospective 5](Sprint-Retrospecitve-5)
-
+    - [Sprint Retrospective 5](Sprint-Retrospective-5)
 
