@@ -28,12 +28,12 @@ Everyone rates the last iteration on a scale from 1 to 10. Then they have to sug
 
 | Rating | Action |
 |--------|--------|
-| 8      | bla    |
-|  7      |        |
-|   6     |        |
-|    9    |        |
-|     5   |        |
-|      6  |        |
+| 8      | Proper assignment of proper tasks early   |
+| 7      | Do things early and not in end       |
+| 6      | Need more free time -> more motivation       |
+| 9      | Fachartikel part of the sprint was good. It is normal to have less motivation after pushing so hard. And in the end we made it. So only action for me would be to have more time, more free time as well.       |
+| 5      | Longer sprint duration ;)       |
+| 6      | Too many things...       |
 
 ## Decide What To Do: Have beer 🍻
 We decided that we need to have a beer together. That was how we closed the retrospective :D
