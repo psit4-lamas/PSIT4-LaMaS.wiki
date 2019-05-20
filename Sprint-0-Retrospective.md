@@ -2,7 +2,7 @@
 
 ## Stop doing
 * Meetings are too long: 
-** not clear:
+   * * ** not clear:
 *** what is expected in the meeting?
 *** what quality is expected? (finished version?)
 * discussion were too long:
