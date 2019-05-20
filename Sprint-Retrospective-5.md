@@ -25,14 +25,15 @@ Write issues for the columns “repeat” and “avoid”. Let everyone read out
 
 ## Generate Insights: Perfection Game
 Everyone rates the last iteration on a scale from 1 to 10. Then they have to suggest what action(s) would make the next iteration a perfect 10.
-| **Rating** | Action |
+
+| Rating | Action |
 |--------|--------|
-| 8      | bla    |
-| 7       |        |
-| 6       |        |
-|  9      |        |
-|   5     |        |
-|    6    |        |
+| 1      | bla    |
+|        |        |
+|        |        |
+|        |        |
+|        |        |
+|        |        |
 
 ## Decide What To Do: Have beer 🍻
 We decided that we need to have a beer together. That was how we closed the retrospective :D
